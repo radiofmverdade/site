@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rádio FM Verdade 98.7 | A verdadeira Rádio</title>
+    <meta name="description" content="A maior rádio de Granja-CE. Música, notícias e a sua participação ao vivo na 98.7 FM.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Outfit:wght@300;400;600;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand-primary: #1e40af;
+            --brand-secondary: #dc2626;
+            --brand-success: #22c55e;
+            --glass-bg: rgba(255, 255, 255, 0.7);
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background: #f8fafc;
+            color: #0f172a;
+        }
+        
+        h1, h2, h3, .font-display { font-family: 'Outfit', sans-serif; }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #1e3a8a, #0f172a);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .player-bar {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .marquee-wrapper {
+            width: 100%;
+            overflow: hidden;
+            background: rgba(30, 64, 175, 0.1);
+            padding: 4px 0;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 20s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .btn-premium {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-premium:active { transform: scale(0.95); }
+
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            background: #ef4444;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 6px;
+            box-shadow: 0 0 0 rgba(239, 68, 68, 0.4);
+            animation: pulse-red 2s infinite;
+        }
+
+        @keyframes pulse-red {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+
+        .scroll-hide::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="pb-32">
+
+    <!-- Header Transparente -->
+    <header class="absolute top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-white p-1 rounded-xl shadow-lg rotate-[-3deg]">
+                    <img src="https://img.radios.com.br/radio/lg/radio32341_1752150709.png" alt="Logo" class="h-12 w-12 rounded-lg">
+                </div>
+                <div class="text-white">
+                    <span class="block font-black text-xl tracking-tighter leading-none">FM VERDADE</span>
+                    <span class="text-[10px] font-bold tracking-[0.3em] text-blue-400">98.7 GRANJA-CE</span>
+                </div>
+            </div>
+            
+            <a href="https://wa.me/5588998604686" target="_blank" class="hidden md:flex items-center gap-2 bg-green-500 text-white px-5 py-2.5 rounded-full font-bold hover:bg-green-600 transition shadow-xl">
+                <i class="fab fa-whatsapp"></i>
+                OUVINTE VIP
+            </a>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="hero-gradient min-h-[80vh] flex items-center pt-24 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-20 left-10 w-96 h-96 bg-blue-500 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-10 right-10 w-80 h-80 bg-red-600 rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2 rounded-full mb-6">
+                    <span class="live-dot"></span>
+                    <span class="text-white text-xs font-bold tracking-widest uppercase">No Ar: Programação Interativa</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6">
+                    Sinta a Voz da <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-200">nossa cidade</span>
+                </h1>
+                
+                <p class="text-blue-100/70 text-lg md:text-xl mb-10 max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
+                    Somos a sintonia entre você e o que há de melhor. 24 HORAS com você!
+                </p>
+                
+                <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                    <button id="hero-play-trigger" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-black text-lg flex items-center gap-3 shadow-2xl transition group btn-premium">
+                        <i class="fas fa-play group-hover:scale-125 transition"></i>
+                        OUVIR AGORA
+                    </button>
+                    <div class="flex items-center gap-3 bg-white/5 backdrop-blur-md border border-white/10 px-6 py-4 rounded-2xl">
+                        <div class="flex -space-x-3">
+                            <img src="https://i.pravatar.cc/40?img=1" class="w-8 h-8 rounded-full border-2 border-slate-900">
+                            <img src="https://i.pravatar.cc/40?img=2" class="w-8 h-8 rounded-full border-2 border-slate-900">
+                            <img src="https://i.pravatar.cc/40?img=3" class="w-8 h-8 rounded-full border-2 border-slate-900">
+                        </div>
+                        <span class="text-white font-bold text-sm">+3.8k Ativos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative hidden lg:block">
+                <div class="glass-card p-4 rounded-[40px] shadow-2xl rotate-2 hover:rotate-0 transition duration-700">
+                    <img src="https://radiobrasilhits.com.br/wp-content/uploads/2021/07/mulher.png" alt="Studio" class="rounded-[32px] w-full h-[500px] object-cover">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl max-w-[200px]">
+                        <p class="text-blue-900 font-black text-3xl">98.7</p>
+                        <p class="text-slate-500 text-xs font-bold">Mhz de pura energia e alegria diária.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAs de Ação Rápida -->
+    <section class="max-w-7xl mx-auto px-6 -mt-16 relative z-30">
+        <div class="grid md:grid-cols-3 gap-6">
+            <a href="https://wa.me/5588998604686?text=Quero pedir uma música!" target="_blank" class="bg-white p-8 rounded-[2.5rem] shadow-xl hover:shadow-2xl transition group border-b-8 border-blue-600">
+                <div class="h-14 w-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                    <i class="fas fa-music text-blue-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-black mb-2">Peça sua Música</h3>
+                <p class="text-slate-500 text-sm">Sua preferida toca aqui. Envie agora para o estúdio!</p>
+            </a>
+
+            <a href="https://wa.me/5588998604686?text=Manda um alô!" target="_blank" class="bg-white p-8 rounded-[2.5rem] shadow-xl hover:shadow-2xl transition group border-b-8 border-red-600">
+                <div class="h-14 w-14 bg-red-100 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                    <i class="fas fa-microphone text-red-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-black mb-2">Mande um Alô</h3>
+                <p class="text-slate-500 text-sm">Abraços, aniversários e avisos para toda a cidade.</p>
+            </a>
+
+            <div class="bg-gradient-to-br from-blue-700 to-blue-900 p-8 rounded-[2.5rem] shadow-xl text-white">
+                <h3 class="text-2xl font-black mb-4">Apoio Cultural</h3>
+                <div class="space-y-4">
+                    <div class="bg-white/10 p-3 rounded-xl">
+                        <p class="text-xs font-bold text-blue-300">SEJA NOSSO PARCEIRO</p>
+                        <p class="text-sm">A rádio que mais cresce na região.</p>
+                    </div>
+                    <a href="https://wa.me/5588998604686?text=Quero ser um apoio cultural" class="text-sm font-bold underline flex items-center gap-2">
+                        Saiba mais <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova Seção: 3 Motivos para ouvir -->
+    <section class="py-24 max-w-7xl mx-auto px-6 overflow-hidden">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-blue-600/10 rounded-full blur-3xl"></div>
+                <div class="rounded-[3rem] overflow-hidden shadow-2xl rotate-[-2deg] hover:rotate-0 transition duration-500 border-4 border-white">
+                    <img src="https://cdn.prod.website-files.com/5f81e0a696115863da6ee0ef/629e8ec440914ecbd8a1bc7b_imagem_caso2.png" alt="Ouvindo Rádio" class="w-full h-full object-cover">
+                </div>
+            </div>
+            
+            <div class="space-y-12">
+                <div>
+                    <h2 class="text-4xl font-black text-slate-900 mb-2 leading-tight">3 Motivos para ouvir a <br><span class="text-blue-600">FM Verdade</span></h2>
+                    <div class="w-20 h-1.5 bg-red-600 rounded-full"></div>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Motivo 1 -->
+                    <div class="flex gap-6 group">
+                        <div class="h-16 w-16 shrink-0 bg-blue-600 rounded-2xl flex items-center justify-center text-white shadow-xl group-hover:scale-110 transition">
+                            <i class="fas fa-award text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-black text-slate-900 mb-2">100% Tradição e credibilidade</h4>
+                            <p class="text-slate-500 leading-relaxed">Tem décadas de história e conquistou um lugar de respeito no coração dos ouvintes. Sua credibilidade é um dos fatores que a mantém grande.</p>
+                        </div>
+                    </div>
+
+                    <!-- Motivo 2 -->
+                    <div class="flex gap-6 group">
+                        <div class="h-16 w-16 shrink-0 bg-red-600 rounded-2xl flex items-center justify-center text-white shadow-xl group-hover:scale-110 transition">
+                            <i class="fas fa-hand-holding-heart text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-black text-slate-900 mb-2">É Gratuita e acessível</h4>
+                            <p class="text-slate-500 leading-relaxed">Diferente dos serviços de streaming pagos, a FM Verdade não exige assinatura, tornando-se uma alternativa acessível para qualquer pessoa.</p>
+                        </div>
+                    </div>
+
+                    <!-- Motivo 3 -->
+                    <div class="flex gap-6 group">
+                        <div class="h-16 w-16 shrink-0 bg-slate-900 rounded-2xl flex items-center justify-center text-white shadow-xl group-hover:scale-110 transition">
+                            <i class="fas fa-headset text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-black text-slate-900 mb-2">Companhia garantida</h4>
+                            <p class="text-slate-500 leading-relaxed">Para muitos, o rádio é um verdadeiro companheiro. Durante atividades diárias ou momentos de solidão, a Verdade preenche o ambiente com vozes familiares.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mural Padlet -->
+    <section class="py-12 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-black text-slate-900 mb-2">PARTICIPE AQUI</h2>
+            <p class="text-slate-500">Escreva seu recado no nosso mural interativo.</p>
+        </div>
+        <div class="rounded-[2.5rem] overflow-hidden shadow-2xl border border-slate-200">
+            <div class="padlet-embed" style="border:none;box-sizing:border-box;overflow:hidden;position:relative;width:100%;background:#F4F4F4">
+                <p style="padding:0;margin:0">
+                    <iframe src="https://padlet.com/embed/er9dea87258odifo" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" style="width:100%;height:608px;display:block;padding:0;margin:0"></iframe>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programação -->
+    <section id="programacao" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black text-slate-900 mb-4">Nossa grade de sucesso</h2>
+            <p class="text-slate-500">Acompanhe nossa programação diária completa.</p>
+        </div>
+
+        <div class="bg-white rounded-[3rem] p-4 md:p-8 shadow-sm border border-slate-100">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Itens da programação preservados -->
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-blue-500 flex items-center justify-center text-white font-black text-sm shadow-lg">05h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Manhã Musical</h4><p class="text-xs text-slate-500">Sons para despertar.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-blue-600 flex items-center justify-center text-white font-black text-sm shadow-lg text-center leading-none">06h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Cleber Ceará</h4><p class="text-xs text-slate-500">Show da Manhã - 1ª Parte.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-slate-800 flex items-center justify-center text-white font-black text-sm shadow-lg">06:30</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Notícias do Dia</h4><p class="text-xs text-slate-500">Informação de primeira hora.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-blue-700 flex items-center justify-center text-white font-black text-sm shadow-lg">07h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Show da Manhã</h4><p class="text-xs text-slate-500">Continuação com Cleber Ceará.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-indigo-600 flex items-center justify-center text-white font-black text-sm shadow-lg">08h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Paula</h4><p class="text-xs text-slate-500">Sintonia Verdade.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-blue-800 flex items-center justify-center text-white font-black text-sm shadow-lg">09h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Marcos Tony</h4><p class="text-xs text-slate-500">Comando da manhã.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-red-600 flex items-center justify-center text-white font-black text-sm shadow-lg">12h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Sons da Verdade</h4><p class="text-xs text-slate-500">O melhor do som local.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-orange-600 flex items-center justify-center text-white font-black text-sm shadow-lg">14:30</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">F. Silva</h4><p class="text-xs text-slate-500">Geração Verdade.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-red-700 flex items-center justify-center text-white font-black text-sm shadow-lg">16h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">F. Silva</h4><p class="text-xs text-slate-500">Bregão da Verdade.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-yellow-600 flex items-center justify-center text-white font-black text-sm shadow-lg">17h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Forrozão Verdade</h4><p class="text-xs text-slate-500">O melhor do forró.</p></div>
+                </div>
+                <div class="flex items-center gap-4 p-6 rounded-3xl bg-slate-50 border border-transparent hover:border-blue-200 transition">
+                    <div class="h-16 w-16 rounded-2xl bg-blue-900 flex items-center justify-center text-white font-black text-sm shadow-lg">18h</div>
+                    <div><h4 class="font-bold text-slate-900 leading-tight">Sons da Verdade</h4><p class="text-xs text-slate-500">Música e informação.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Player Fixo -->
+    <div class="fixed bottom-0 left-0 right-0 z-[100] player-bar">
+        <div class="marquee-wrapper">
+            <div class="marquee-content text-blue-300 text-[10px] font-bold tracking-widest uppercase">
+                Ouvindo FM Verdade 98.7 • A rádio número 1 de Granja e região • Participe agora: (88) 99860-4686 • Mande seu áudio pelo WhatsApp • A rádio que fala a nossa língua!
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 flex-1 min-w-0">
+                <div class="relative group">
+                    <div class="h-14 w-14 rounded-2xl overflow-hidden shadow-2xl relative">
+                        <img src="https://img.radios.com.br/radio/lg/radio32341_1752150709.png" class="w-full h-full object-cover">
+                        <div id="loading-spinner" class="absolute inset-0 bg-black/60 hidden items-center justify-center">
+                            <i class="fas fa-circle-notch fa-spin text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 mb-0.5">
+                        <span class="bg-red-600 text-[10px] font-black text-white px-2 py-0.5 rounded-md leading-none">AO VIVO</span>
+                        <h4 class="text-white font-black text-sm md:text-lg truncate">FM VERDADE 98,7</h4>
+                    </div>
+                    <p class="text-blue-400 text-xs font-bold truncate">ESTADO: CONECTADO <span id="status-indicator" class="ml-1 h-2 w-2 bg-green-500 rounded-full inline-block"></span></p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-4">
+                <div class="flex items-center gap-6">
+                    <button id="main-play-btn" class="h-14 w-14 bg-white text-blue-900 rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all group">
+                        <i id="play-icon" class="fas fa-play text-xl translate-x-0.5 group-hover:scale-110 transition"></i>
+                    </button>
+                    
+                    <div class="hidden sm:flex items-center gap-3 bg-white/10 px-4 py-2.5 rounded-2xl">
+                        <i class="fas fa-volume-down text-blue-400 text-xs"></i>
+                        <input id="volume-control" type="range" class="w-24 h-1 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-blue-500" min="0" max="1" step="0.1" value="0.8">
+                        <i class="fas fa-volume-up text-blue-400 text-xs"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hidden md:flex flex-1 justify-end">
+                <a href="https://wa.me/5588998604686" class="bg-green-500/10 hover:bg-green-500/20 border border-green-500/20 text-green-400 px-6 py-3 rounded-2xl font-black text-sm flex items-center gap-2 transition">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                    PEDIR MÚSICA
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <audio id="radio-audio" crossorigin="anonymous">
+        <source src="https://stm23.xcast.com.br:11038/stream" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const audio = document.getElementById('radio-audio');
+        const playBtn = document.getElementById('main-play-btn');
+        const heroPlayBtn = document.getElementById('hero-play-trigger');
+        const playIcon = document.getElementById('play-icon');
+        const spinner = document.getElementById('loading-spinner');
+        const statusInd = document.getElementById('status-indicator');
+        const volumeControl = document.getElementById('volume-control');
+
+        let isPlaying = false;
+
+        async function toggleRadio() {
+            try {
+                if (isPlaying) {
+                    audio.pause();
+                    updateUI(false);
+                } else {
+                    spinner.style.display = 'flex';
+                    await audio.play();
+                    updateUI(true);
+                }
+                isPlaying = !isPlaying;
+            } catch (error) {
+                console.error("Erro no stream:", error);
+                statusInd.classList.replace('bg-green-500', 'bg-red-500');
+            } finally {
+                spinner.style.display = 'none';
+            }
+        }
+
+        function updateUI(playing) {
+            if (playing) {
+                playIcon.className = 'fas fa-pause text-xl';
+                statusInd.classList.replace('bg-slate-500', 'bg-green-500');
+            } else {
+                playIcon.className = 'fas fa-play text-xl translate-x-0.5';
+                statusInd.classList.replace('bg-green-500', 'bg-slate-500');
+            }
+        }
+
+        playBtn.addEventListener('click', toggleRadio);
+        heroPlayBtn.addEventListener('click', toggleRadio);
+        volumeControl.addEventListener('input', (e) => { audio.volume = e.target.value; });
+
+        audio.onerror = () => {
+            statusInd.classList.replace('bg-green-500', 'bg-red-500');
+            setTimeout(() => audio.load(), 5000);
+        };
+    </script>
+</body>
+</html>
